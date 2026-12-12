@@ -16,3 +16,18 @@ A Python command-line script that fetches a web page, locates a Wikipedia-style 
 Install dependencies:
 ```bash
 pip install requests beautifulsoup4
+how to use
+git clone [https://github.com/557766umer/wiki-table-scrapper.git](https://github.com/557766umer/wiki-table-scrapper.git)
+cd wiki-table-scrapper
+
+python webscrapper.py
+
+### Saving on GitHub
+* Paste the text above into the **Enter file contents here** editor box[span_1](start_span)[span_1](end_span).
+* Click **Commit changes...** (top right) and confirm to save `README.md` to the `main` branch.
+
+Once you commit `README.md`, do you want to clean up the extra practice files from the repository so only the scraper files stay on `main`?
+
+
+
+
