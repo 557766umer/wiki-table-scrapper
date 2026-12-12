@@ -1,0 +1,11 @@
+Review Python file I/O and CSV handling.
+Review Python file I/O and CSV handling.
+Review Python file I/O and CSV handling.
+Practice using the with-statement so files close automatically.
+Test reading and writing both plain text and CSV notes.
+Review Python file I/O and CSV handling.
+Practice using the with-statement so files close automatically.
+Test reading and writing both plain text and CSV notes.
+Review Python file I/O and CSV handling.
+Practice using the with-statement so files close automatically.
+Test reading and writing both plain text and CSV notes.

@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loops</title>
+</head>
+<body>
+<h1 id="text"></h1>
+<br>
+<h1 id="fruits"></h1>
+<br>
+<h1 id="numbers"></h1>
+<br>
+<h1 id="numtext2"></h1>
+<script>
+//using for loop
+let cars = ["BMW", "Volvo", "Saab", "Ford"];
+let text = "";
+for (let i = 0; i < cars.length; i++) {
+text +="car:" + cars[i] + "<br>";
+}
+document.getElementById("text").innerHTML = text;
+let fruits = ["apple", "banana", "orange"];
+let fruitText = "";
+let j = 0;
+//using while loop
+while (j < fruits.length) {
+fruitText += "fruit: " + fruits[j] + "<br>";
+j++;
+}
+document.getElementById("fruits").innerHTML = fruitText;
+//using continue && break
+let num = [1,2,3,4,5,6,7];
+let numtext = "";
+for(let k = 0; k < num.length; k++){
+    numtext += "number: " + num[k] + "<br>";
+    if (num[k]==3){
+        break;
+    }
+}
+document.getElementById("numbers").innerHTML = numtext;
+</script>
+</body>
+</html>
